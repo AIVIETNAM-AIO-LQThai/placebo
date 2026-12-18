@@ -1,0 +1,30 @@
+# Claude Code local configuration
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+# Credentials
+.env
+.env.*
+!.env.example
+secrets/
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Research data and large artifacts
+data/raw/
+data/private/
+checkpoints/
+artifacts/
+
+# Local editor settings
+.vscode/
+
+# Temporary experimental outputs
+results/tmp/
+logs/
